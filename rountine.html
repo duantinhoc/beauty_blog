@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routine Buổi Tối - Phục Hồi Da</title>
+    <style>
+        :root {
+            --bg-soft-blue: #f0f4f8;
+            --card-white: #ffffff;
+            --step-blue: #7da1c4; 
+            --text-dark: #334455;
+            --accent-teal: #a8dadc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background-color: var(--bg-soft-blue);
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px; 
+            width: 95%;
+            background: var(--card-white);
+            border-radius: 35px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+            display: flex; 
+            overflow: hidden; 
+            align-items: stretch;
+        }
+
+        /* Phần nội dung bên trái */
+        .content-side {
+            flex: 0.8; 
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 400px;
+        }
+
+        /* PHẦN HÌNH ẢNH BÊN PHẢI - Đã tăng mạnh chiều cao */
+        .image-side {
+            flex: 1.2; 
+            background-image: url('https://i.pinimg.com/736x/bf/92/40/bf92407e27072c968eced5ba41c81b94.jpg');
+            background-size: cover;
+            background-position: center;
+            /* Tăng chiều cao dọc ở đây để ảnh hiển thị hết */
+            min-height: 1100px; 
+        }
+
+        h1 {
+            color: var(--step-blue);
+            text-transform: uppercase;
+            font-size: 32px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-align: left;
+            font-weight: 800;
+        }
+
+        .tagline {
+            font-style: italic;
+            color: var(--text-dark);
+            font-size: 20px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .intro-text {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: var(--text-dark);
+            text-align: left;
+        }
+
+        .section-title {
+            color: var(--step-blue);
+            font-size: 22px;
+            font-weight: bold;
+            border-left: 6px solid var(--accent-teal);
+            padding-left: 15px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
+        ul li {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .color-item {
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 15px;
+            font-size: 16px;
+            text-align: center;
+            font-weight: 500;
+            background-color: #f9fbff;
+        }
+
+        .back-home {
+            margin-top: 40px;
+            text-decoration: none;
+            color: #888;
+            font-size: 16px;
+            display: block;
+            text-align: left;
+        }
+
+        .back-home:hover {
+            color: var(--step-blue);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                flex-direction: column-reverse;
+                max-width: 700px;
+            }
+            .content-side {
+                flex: none;
+                padding: 35px;
+            }
+            .image-side {
+                flex: none;
+                min-height: 600px; /* Chiều cao trên mobile */
+            }
+            h1, .tagline, .intro-text, .back-home {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content-side">
+            <h1>ROUTINE BUỔI TỐI</h1>
+            <p class="tagline">Chăm sóc da chuyên sâu sau một ngày dài.</p>
+
+            <p class="intro-text">
+                Tẩy trang – Rửa mặt – Toner – Serum – Kem dưỡng giúp da phục hồi và sáng khỏe. Hãy dành thời gian để làn da được tái tạo tốt nhất.
+            </p>
+
+            <div class="section-title">Các bước thực hiện</div>
+            <ul>
+                <li><strong>Double Cleansing:</strong> Tẩy trang sạch sâu và rửa mặt dịu nhẹ.</li>
+                <li><strong>Cân bằng da:</strong> Sử dụng Toner để cấp ẩm tức thì.</li>
+                <li><strong>Đặc trị:</strong> Serum phục hồi hoặc làm sáng tùy nhu cầu.</li>
+                <li><strong>Khóa ẩm:</strong> Kem dưỡng để giữ trọn dưỡng chất suốt đêm.</li>
+            </ul>
+
+            <div class="section-title">Lợi ích của việc skincare tối</div>
+            <div class="color-grid">
+                <div class="color-item" style="border-top: 5px solid #a8dadc;">Phục hồi hư tổn</div>
+                <div class="color-item" style="border-top: 5px solid #7da1c4;">Tăng sinh Collagen</div>
+                <div class="color-item" style="border-top: 5px solid #a8dadc;">Làm sáng tông da</div>
+                <div class="color-item" style="border-top: 5px solid #7da1c4;">Giảm căng thẳng</div>
+            </div>
+            
+            <a href="index.html" class="back-home">← Quay về trang chính của tôi</a>
+        </div>
+
+        <div class="image-side"></div>
+    </div>
+
+</body>
+</html>

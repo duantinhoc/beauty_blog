@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo Khối Judydoll - Định Hình Gương Mặt</title>
+    <style>
+        :root {
+            --bg-gray: #f2f2f2;
+            --card-white: #ffffff;
+            --judy-silver: #a6a6a6; /* Màu bạc/xám của bảng tạo khối */
+            --judy-brown: #8c7b70; /* Màu shadow đặc trưng */
+            --text-gray: #444444;
+            --accent-gray: #ebebeb;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background-color: var(--bg-gray);
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            background: var(--card-white);
+            border-radius: 35px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            display: flex; 
+            overflow: hidden; 
+            align-items: stretch;
+        }
+
+        /* Phần nội dung bên trái */
+        .content-side {
+            flex: 1;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Phần hình ảnh bên phải */
+        .image-side {
+            flex: 1;
+            /* Ảnh minh họa bảng tạo khối Judydoll */
+            background-image: url('https://i.pinimg.com/1200x/83/82/7f/83827f5d2541cfed1c8d84c7d0573b96.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 800px;
+        }
+
+        h1 {
+            color: var(--judy-brown);
+            text-transform: uppercase;
+            font-size: 32px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-align: left;
+            font-weight: 800;
+        }
+
+        .tagline {
+            font-style: italic;
+            color: var(--judy-silver);
+            font-size: 20px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .intro-text {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: var(--text-gray);
+        }
+
+        .section-title {
+            color: var(--judy-brown);
+            font-size: 22px;
+            font-weight: bold;
+            border-left: 6px solid var(--judy-silver);
+            padding-left: 15px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
+        ul li {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: var(--text-gray);
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .color-item {
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 15px;
+            font-size: 16px;
+            text-align: center;
+            font-weight: 500;
+            background-color: var(--accent-gray);
+        }
+
+        .back-home {
+            margin-top: 40px;
+            text-decoration: none;
+            color: #888;
+            font-size: 16px;
+            display: block;
+        }
+
+        .back-home:hover {
+            color: var(--judy-brown);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column-reverse;
+            }
+            .image-side {
+                min-height: 450px;
+            }
+            .content-side {
+                padding: 35px;
+            }
+            h1, .tagline {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content-side">
+            <h1>TẠO KHỐI JUDYDOLL</h1>
+            <p class="tagline">Phù phép gương mặt thon gọn trong tích tắc.</p>
+
+            <p class="intro-text">
+                Bảng tạo khối 4 ngăn thần thánh từ Judydoll là bí quyết giúp bạn có sống mũi cao thanh thoát và gương mặt V-line tự nhiên mà không bị bết dính.
+            </p>
+
+            <div class="section-title">Điểm cộng nổi bật</div>
+            <ul>
+                <li><strong>Thiết kế 4 trong 1:</strong> Kết hợp giữa tạo khối (contour) và bắt sáng (highlight).</li>
+                <li><strong>Hạt phấn siêu mịn:</strong> Dễ tán đều, không gây mốc nền hay lộ vân da.</li>
+                <li><strong>Màu sắc tự nhiên:</strong> Tông màu lạnh phù hợp hoàn hảo với làn da châu Á.</li>
+            </ul>
+
+            <div class="section-title">Các ngăn trong bảng màu</div>
+            <div class="color-grid">
+                <div class="color-item" style="border-top: 5px solid #d9d0c7;">Matte Highlight</div>
+                <div class="color-item" style="border-top: 5px solid #c4b7ad;">Shadow Contour</div>
+                <div class="color-item" style="border-top: 5px solid #f2e9e1;">Shimmer Glow</div>
+                <div class="color-item" style="border-top: 5px solid #a69990;">Nose Shadow</div>
+            </div>
+            
+            <a href="index.html" class="back-home">← Quay về trang chính của tôi</a>
+        </div>
+
+        <div class="image-side"></div>
+    </div>
+
+</body>
+</html>
